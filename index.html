@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A personal backup system using Rclone and the Google Drive API.">
+  <title>AI Workshop Backup</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17283b;
+      --muted: #46596c;
+      --accent: #075e55;
+      --line: #cbd9df;
+      --paper: #fff;
+      font: 100%/1.65 system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #edf3f5; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: .25rem; }
+    .wrap { width: min(100% - 2rem, 66rem); margin-inline: auto; }
+    header { background: var(--paper); border-bottom: 1px solid var(--line); }
+    header .wrap { display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1rem; }
+    .brand { font-weight: 750; color: var(--ink); text-decoration: none; }
+    nav a[aria-current="page"] { font-weight: 700; }
+    main { padding-block: clamp(2rem, 6vw, 5rem); }
+    article { max-width: 53rem; background: var(--paper); border: 1px solid var(--line);
+      border-top: .35rem solid var(--accent); border-radius: .75rem;
+      padding: clamp(1.25rem, 5vw, 3.5rem); }
+    h1, h2 { line-height: 1.15; text-wrap: balance; }
+    h1 { font-size: clamp(2.15rem, 6vw, 3.5rem); letter-spacing: -.035em; margin: 0 0 1rem; }
+    h2 { font-size: 1.25rem; margin: 1.8rem 0 .45rem; }
+    p { margin: 0; max-width: 65ch; overflow-wrap: anywhere; }
+    p + p { margin-top: .85rem; }
+    .lead { font-size: 1.13rem; }
+    .status { color: var(--muted); margin-top: .85rem; }
+    section + section { border-top: 1px solid var(--line); margin-top: 1.6rem; }
+    code { color: var(--accent); overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="./index.html">AI Workshop Backup</a>
+      <nav aria-label="Main navigation"><a href="./privacy.html">Privacy Policy</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <article>
+      <h1>AI Workshop Backup</h1>
+      <p class="lead">AI Workshop Backup is a personal system designed to automate backups of creative materials and technical projects. It is intended for use by its owner only.</p>
+      <p class="status">The backup workflow is currently being configured.</p>
+      <section>
+        <h2>How it works</h2>
+        <p>Rclone uses the Google Drive API to store selected backup files in the owner's Google Drive account. The owner grants access through OAuth 2.0. The application requests only the limited <code>drive.file</code> scope to work with files it creates or that are made available to it.</p>
+        <p>See the <a href="./privacy.html">Privacy Policy</a> for details about data use, retention, and deletion.</p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

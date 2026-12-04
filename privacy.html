@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How AI Workshop Backup handles data, retention, and deletion.">
+  <title>Privacy Policy | AI Workshop Backup</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17283b;
+      --muted: #46596c;
+      --accent: #075e55;
+      --line: #cbd9df;
+      --paper: #fff;
+      font: 100%/1.65 system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #edf3f5; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: .25rem; }
+    .wrap { width: min(100% - 2rem, 66rem); margin-inline: auto; }
+    header { background: var(--paper); border-bottom: 1px solid var(--line); }
+    header .wrap { display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: .5rem 1.5rem; padding-block: 1rem; }
+    .brand { font-weight: 750; color: var(--ink); text-decoration: none; }
+    nav a[aria-current="page"] { font-weight: 700; }
+    main { padding-block: clamp(2rem, 6vw, 5rem); }
+    article { max-width: 53rem; background: var(--paper); border: 1px solid var(--line);
+      border-top: .35rem solid var(--accent); border-radius: .75rem;
+      padding: clamp(1.25rem, 5vw, 3.5rem); }
+    h1, h2 { line-height: 1.15; text-wrap: balance; }
+    h1 { font-size: clamp(2.15rem, 6vw, 3.5rem); letter-spacing: -.035em; margin: 0 0 1rem; }
+    h2 { font-size: 1.25rem; margin: 1.8rem 0 .45rem; }
+    p { margin: 0; max-width: 65ch; overflow-wrap: anywhere; }
+    p + p { margin-top: .85rem; }
+    .lead { font-size: 1.13rem; }
+    .status { color: var(--muted); margin-top: .85rem; }
+    section + section { border-top: 1px solid var(--line); margin-top: 1.6rem; }
+    code { color: var(--accent); overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="brand" href="./index.html">AI Workshop Backup</a>
+      <nav aria-label="Main navigation"><a href="./privacy.html" aria-current="page">Privacy Policy</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <article>
+      <h1>Privacy Policy</h1>
+      <p class="lead">This policy describes how AI Workshop Backup handles data. The application is intended for personal backup use by its owner, and the backup workflow is currently being configured.</p>
+      <section>
+        <h2>Data used and why</h2>
+        <p>For backup operations, Rclone processes the creative files and technical project files the owner selects. It uses file contents and related metadata, such as names, folder locations, sizes, and modification times, to store and manage those backups in Google Drive.</p>
+      </section>
+      <section>
+        <h2>Google Drive access</h2>
+        <p>The owner authorizes access through OAuth 2.0. The only Google Drive scope requested is <code>drive.file</code>, which limits file access to items the app creates or that are made available to it.</p>
+      </section>
+      <section>
+        <h2>Storage and retention</h2>
+        <p>Backup files are stored in the owner's own Google Drive account. The owner controls how long those backups are kept. OAuth credentials and tokens are stored locally in the owner's Rclone configuration.</p>
+      </section>
+      <section>
+        <h2>Sharing, advertising, and analytics</h2>
+        <p>The application does not sell user data or use it for advertising or analytics. For backup operations, it sends data to Google as needed to use the Google Drive API. It does not send backup data to other services. These informational pages set no cookies and contain no analytics, advertising, or data collection forms.</p>
+      </section>
+      <section>
+        <h2>Revoking access and deleting data</h2>
+        <p>The owner can remove the app's access through <a href="https://myaccount.google.com/connections">Google Account connections</a>. Revoking access does not delete existing backups. To delete backups, the owner can move the selected files to Google Drive's Trash and permanently delete those items from Trash if desired.</p>
+        <p>The owner can also remove the local Rclone connection for this app to remove its saved authorization data from the active Rclone configuration.</p>
+      </section>
+      <section>
+        <h2>Google user data policy</h2>
+        <p>AI Workshop Backup's use of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+      </section>
+    </article>
+  </main>
+</body>
+</html>
